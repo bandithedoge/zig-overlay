@@ -52107,28 +52107,28 @@
       }
     },
     "x86_64-darwin": {
-      "file": "zig-x86_64-macos-0.18.0-dev.935+ead8f5a7a.tar.xz",
-      "sha256": "95f4939ba491970a74001c291b7e88e73ff3505f5a9115e4e9b9af6eb9fec660",
-      "version": "0.18.0-dev.935+ead8f5a7a",
-      "url": "https://pkg.hexops.org/zig/zig-x86_64-macos-0.18.0-dev.935+ead8f5a7a.tar.xz"
+      "file": "zig-x86_64-macos-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "efda34645990380a40e23c48e2582682999a6b77694ecfe27da05cc930a128eb",
+      "version": "0.18.0-dev.1452+1261d08ff",
+      "url": "https://pkg.hexops.org/zig/zig-x86_64-macos-0.18.0-dev.1452+1261d08ff.tar.xz"
     },
     "aarch64-darwin": {
-      "file": "zig-aarch64-macos-0.18.0-dev.935+ead8f5a7a.tar.xz",
-      "sha256": "86917e13b3312d34f0f58d206986a7927dd608ce31f21712cace4758043c80ce",
-      "version": "0.18.0-dev.935+ead8f5a7a",
-      "url": "https://pkg.hexops.org/zig/zig-aarch64-macos-0.18.0-dev.935+ead8f5a7a.tar.xz"
+      "file": "zig-aarch64-macos-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "9238f41be437cedf9c18593529aa79c45a1f80db488364e92bff8587024aeb11",
+      "version": "0.18.0-dev.1452+1261d08ff",
+      "url": "https://pkg.hexops.org/zig/zig-aarch64-macos-0.18.0-dev.1452+1261d08ff.tar.xz"
     },
     "x86_64-linux": {
-      "file": "zig-x86_64-linux-0.18.0-dev.935+ead8f5a7a.tar.xz",
-      "sha256": "76258449f1088b6f80359944f9735a4c96e94246e553111155f0af6457ff8de4",
-      "version": "0.18.0-dev.935+ead8f5a7a",
-      "url": "https://pkg.hexops.org/zig/zig-x86_64-linux-0.18.0-dev.935+ead8f5a7a.tar.xz"
+      "file": "zig-x86_64-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "224079cf8d2c02a70c4a78f4424db84b425d057f1a6c2bc82deb387f25983abf",
+      "version": "0.18.0-dev.1452+1261d08ff",
+      "url": "https://pkg.hexops.org/zig/zig-x86_64-linux-0.18.0-dev.1452+1261d08ff.tar.xz"
     },
     "aarch64-linux": {
-      "file": "zig-aarch64-linux-0.18.0-dev.935+ead8f5a7a.tar.xz",
-      "sha256": "37902e91ffbdbaf3e62bf94ba3c7721da13a7d0dbf89a3378d30f5100d3ac0b2",
-      "version": "0.18.0-dev.935+ead8f5a7a",
-      "url": "https://pkg.hexops.org/zig/zig-aarch64-linux-0.18.0-dev.935+ead8f5a7a.tar.xz"
+      "file": "zig-aarch64-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "53b3906024dd4dba56fd06058b811e9e47aefecc7934d3f56a9de6345c7498ce",
+      "version": "0.18.0-dev.1452+1261d08ff",
+      "url": "https://pkg.hexops.org/zig/zig-aarch64-linux-0.18.0-dev.1452+1261d08ff.tar.xz"
     },
     "x86_64-windows": {
       "file": "zig-windows-x86_64-0.14.0-dev.2577+271452d22.zip",
@@ -52147,28 +52147,28 @@
       "url": "https://pkg.machengine.org/zig/zig-linux-armv7a-0.14.0-dev.2577+271452d22.tar.xz"
     },
     "riscv64-linux": {
-      "file": "zig-riscv64-linux-0.18.0-dev.935+ead8f5a7a.tar.xz",
-      "sha256": "3072e948dad16d8999f73ddac6458216a9024ad3d8f059d21185994e4674ea8d",
-      "version": "0.18.0-dev.935+ead8f5a7a",
-      "url": "https://pkg.hexops.org/zig/zig-riscv64-linux-0.18.0-dev.935+ead8f5a7a.tar.xz"
+      "file": "zig-riscv64-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "2d2387f687319930d0c484e3157ee9bc0e268a347296454d2627fd858b2ebbcb",
+      "version": "0.18.0-dev.1452+1261d08ff",
+      "url": "https://pkg.hexops.org/zig/zig-riscv64-linux-0.18.0-dev.1452+1261d08ff.tar.xz"
     },
     "powerpc64le-linux": {
-      "file": "zig-powerpc64le-linux-0.18.0-dev.935+ead8f5a7a.tar.xz",
-      "sha256": "7ffd6c2e46cf2c3e29d3d42a811f454d182954a00496a757ae42676e9c0b8814",
-      "version": "0.18.0-dev.935+ead8f5a7a",
-      "url": "https://pkg.hexops.org/zig/zig-powerpc64le-linux-0.18.0-dev.935+ead8f5a7a.tar.xz"
+      "file": "zig-powerpc64le-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "682d4668fe44ba08d567190a188f012f6b8bdf3e855ef747c49583bff8de5fc7",
+      "version": "0.18.0-dev.1452+1261d08ff",
+      "url": "https://pkg.hexops.org/zig/zig-powerpc64le-linux-0.18.0-dev.1452+1261d08ff.tar.xz"
     },
     "loongarch64-linux": {
-      "file": "zig-loongarch64-linux-0.18.0-dev.935+ead8f5a7a.tar.xz",
-      "sha256": "bda6f61760a680c19a418ed8e53e96706fea44d4bfbd596712b603386f4cec05",
-      "version": "0.18.0-dev.935+ead8f5a7a",
-      "url": "https://pkg.hexops.org/zig/zig-loongarch64-linux-0.18.0-dev.935+ead8f5a7a.tar.xz"
+      "file": "zig-loongarch64-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "1cbc702c2c2135644820ba2a6304589cdfaf8e1b915dc8902001d1eeb95a0ecd",
+      "version": "0.18.0-dev.1452+1261d08ff",
+      "url": "https://pkg.hexops.org/zig/zig-loongarch64-linux-0.18.0-dev.1452+1261d08ff.tar.xz"
     },
     "s390x-linux": {
-      "file": "zig-s390x-linux-0.18.0-dev.935+ead8f5a7a.tar.xz",
-      "url": "https://pkg.hexops.org/zig/zig-s390x-linux-0.18.0-dev.935+ead8f5a7a.tar.xz",
-      "sha256": "c9ec888cdb9e2731ff6e55a3b991a15bcbc96489a681459a1ec8c52fbbafebe0",
-      "version": "0.18.0-dev.935+ead8f5a7a"
+      "file": "zig-s390x-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "url": "https://pkg.hexops.org/zig/zig-s390x-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "e4c8ac0e6873f56161ff12087d2e4f8f272ffb7143924198232e05d98b6d03f0",
+      "version": "0.18.0-dev.1452+1261d08ff"
     }
   },
   "2024.11.0-mach": {
@@ -53159,6 +53159,56 @@
       "url": "https://pkg.hexops.org/zig/zig-s390x-linux-0.18.0-dev.935+ead8f5a7a.tar.xz",
       "sha256": "c9ec888cdb9e2731ff6e55a3b991a15bcbc96489a681459a1ec8c52fbbafebe0",
       "version": "0.18.0-dev.935+ead8f5a7a"
+    }
+  },
+  "2026.12.3-mach": {
+    "x86_64-darwin": {
+      "file": "zig-x86_64-macos-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "url": "https://pkg.hexops.org/zig/zig-x86_64-macos-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "efda34645990380a40e23c48e2582682999a6b77694ecfe27da05cc930a128eb",
+      "version": "0.18.0-dev.1452+1261d08ff"
+    },
+    "aarch64-darwin": {
+      "file": "zig-aarch64-macos-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "url": "https://pkg.hexops.org/zig/zig-aarch64-macos-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "9238f41be437cedf9c18593529aa79c45a1f80db488364e92bff8587024aeb11",
+      "version": "0.18.0-dev.1452+1261d08ff"
+    },
+    "x86_64-linux": {
+      "file": "zig-x86_64-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "url": "https://pkg.hexops.org/zig/zig-x86_64-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "224079cf8d2c02a70c4a78f4424db84b425d057f1a6c2bc82deb387f25983abf",
+      "version": "0.18.0-dev.1452+1261d08ff"
+    },
+    "aarch64-linux": {
+      "file": "zig-aarch64-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "url": "https://pkg.hexops.org/zig/zig-aarch64-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "53b3906024dd4dba56fd06058b811e9e47aefecc7934d3f56a9de6345c7498ce",
+      "version": "0.18.0-dev.1452+1261d08ff"
+    },
+    "riscv64-linux": {
+      "file": "zig-riscv64-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "url": "https://pkg.hexops.org/zig/zig-riscv64-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "2d2387f687319930d0c484e3157ee9bc0e268a347296454d2627fd858b2ebbcb",
+      "version": "0.18.0-dev.1452+1261d08ff"
+    },
+    "powerpc64le-linux": {
+      "file": "zig-powerpc64le-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "url": "https://pkg.hexops.org/zig/zig-powerpc64le-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "682d4668fe44ba08d567190a188f012f6b8bdf3e855ef747c49583bff8de5fc7",
+      "version": "0.18.0-dev.1452+1261d08ff"
+    },
+    "loongarch64-linux": {
+      "file": "zig-loongarch64-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "url": "https://pkg.hexops.org/zig/zig-loongarch64-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "1cbc702c2c2135644820ba2a6304589cdfaf8e1b915dc8902001d1eeb95a0ecd",
+      "version": "0.18.0-dev.1452+1261d08ff"
+    },
+    "s390x-linux": {
+      "file": "zig-s390x-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "url": "https://pkg.hexops.org/zig/zig-s390x-linux-0.18.0-dev.1452+1261d08ff.tar.xz",
+      "sha256": "e4c8ac0e6873f56161ff12087d2e4f8f272ffb7143924198232e05d98b6d03f0",
+      "version": "0.18.0-dev.1452+1261d08ff"
     }
   }
 }
