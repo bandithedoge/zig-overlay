@@ -43022,6 +43022,70 @@
       "size": "2581028"
     }
   },
+  "0.18.0-dev.1813+f034c7617": {
+    "version": "0.18.0-dev.78+d063b84f",
+    "date": "2026-12-09",
+    "aarch64-linux": {
+      "tarball": "https://builds.zigtools.org/zls-aarch64-linux-0.18.0-dev.78+d063b84f.tar.xz",
+      "shasum": "73fbd74a54ddf84323b72ee5f39a8769ea9ba2dbb23288b6c438af0c6be7f770",
+      "size": "4044012"
+    },
+    "aarch64-macos": {
+      "tarball": "https://builds.zigtools.org/zls-aarch64-macos-0.18.0-dev.78+d063b84f.tar.xz",
+      "shasum": "ce32314bcb5b10d04e7e5dd4a069ee50acb274cd658768a7edc2455d7443408f",
+      "size": "1117620"
+    },
+    "aarch64-windows": {
+      "tarball": "https://builds.zigtools.org/zls-aarch64-windows-0.18.0-dev.78+d063b84f.zip",
+      "shasum": "1cabf0035366a7761ecf1b5420e786969762b34b9a6ba1b3060aa0abb70dba8d",
+      "size": "4934511"
+    },
+    "arm-linux": {
+      "tarball": "https://builds.zigtools.org/zls-arm-linux-0.18.0-dev.78+d063b84f.tar.xz",
+      "shasum": "09a767ea13864b03bd864c2ca217d514ec7e1649afc94c4ed2fb011eea55e9c4",
+      "size": "4172680"
+    },
+    "loongarch64-linux": {
+      "tarball": "https://builds.zigtools.org/zls-loongarch64-linux-0.18.0-dev.78+d063b84f.tar.xz",
+      "shasum": "c9f01f5c1aae8c9b50b617cbc6a511a617f7a2bcbac84f87f04cff7b3c75652b",
+      "size": "4544244"
+    },
+    "riscv64-linux": {
+      "tarball": "https://builds.zigtools.org/zls-riscv64-linux-0.18.0-dev.78+d063b84f.tar.xz",
+      "shasum": "bb543d2c832881dadd3e63930d10efff176cf3b18584c135971806b5d5ba9657",
+      "size": "4815028"
+    },
+    "x86-linux": {
+      "tarball": "https://builds.zigtools.org/zls-x86-linux-0.18.0-dev.78+d063b84f.tar.xz",
+      "shasum": "b26edf5b722333fb5fabb7804a822a65d80e27fb62a0c9751d614aa6bb503a91",
+      "size": "4300568"
+    },
+    "x86-windows": {
+      "tarball": "https://builds.zigtools.org/zls-x86-windows-0.18.0-dev.78+d063b84f.zip",
+      "shasum": "5d788f8c9dbd9bc7a3afddbb7e235efba55352cf1ea156d163a4fb8053e2ded8",
+      "size": "5207710"
+    },
+    "x86_64-linux": {
+      "tarball": "https://builds.zigtools.org/zls-x86_64-linux-0.18.0-dev.78+d063b84f.tar.xz",
+      "shasum": "b919b35c326dda8368d8e47be69ba28087caac383c32b63afaa8f3f794724ec5",
+      "size": "4357696"
+    },
+    "x86_64-macos": {
+      "tarball": "https://builds.zigtools.org/zls-x86_64-macos-0.18.0-dev.78+d063b84f.tar.xz",
+      "shasum": "00d2eaf1b7109c833a288bd8dc2b9f36dee41361510fd1adde95fc3f4e8cb40b",
+      "size": "1310200"
+    },
+    "x86_64-windows": {
+      "tarball": "https://builds.zigtools.org/zls-x86_64-windows-0.18.0-dev.78+d063b84f.zip",
+      "shasum": "5e81cbd11c1c9170ea5ffab6f74dee4dc70d578ac3a8ff5126991e5c3b9b7e8a",
+      "size": "5204249"
+    },
+    "wasm32-wasi": {
+      "tarball": "https://builds.zigtools.org/zls-wasm32-wasi-0.18.0-dev.78+d063b84f.tar.xz",
+      "shasum": "10a9d93cbc8a968933cb201e23c9c846c757e8d944896f12b0dfad0b4fbaa5cd",
+      "size": "2581028"
+    }
+  },
   "0.7.1": {
     "code": 0,
     "message": "Zig 0.7.1 is not supported by ZLS"
