@@ -52071,58 +52071,58 @@
     },
     "2027-01-01": {
       "x86_64-darwin": {
-        "file": "zig-x86_64-macos-0.18.0-dev.2087+e861c5192.tar.xz",
-        "url": "https://ziglang.org/builds/zig-x86_64-macos-0.18.0-dev.2087+e861c5192.tar.xz",
-        "sha256": "b5ce79ca217539a0413e2c66697e96d8f8e5089c338f8b82037beba33c77246f",
-        "version": "0.18.0-dev.2087+e861c5192"
+        "file": "zig-x86_64-macos-0.18.0-dev.2093+9608999b2.tar.xz",
+        "url": "https://ziglang.org/builds/zig-x86_64-macos-0.18.0-dev.2093+9608999b2.tar.xz",
+        "sha256": "db4d3af925b9d9f80eab3840e6b7cc22ca7f1de91013c5817b8abd02c83d7da8",
+        "version": "0.18.0-dev.2093+9608999b2"
       },
       "aarch64-darwin": {
-        "file": "zig-aarch64-macos-0.18.0-dev.2087+e861c5192.tar.xz",
-        "url": "https://ziglang.org/builds/zig-aarch64-macos-0.18.0-dev.2087+e861c5192.tar.xz",
-        "sha256": "abbf008d7cc523a48c3c3caa74fb7a0610ce58aec57a7ba6a46da7da16eeafb1",
-        "version": "0.18.0-dev.2087+e861c5192"
+        "file": "zig-aarch64-macos-0.18.0-dev.2093+9608999b2.tar.xz",
+        "url": "https://ziglang.org/builds/zig-aarch64-macos-0.18.0-dev.2093+9608999b2.tar.xz",
+        "sha256": "144d77088ac2f7353678fa443dda534a6190516aea5d3248bb8f5c9765b3dfac",
+        "version": "0.18.0-dev.2093+9608999b2"
       },
       "x86_64-linux": {
-        "file": "zig-x86_64-linux-0.18.0-dev.2087+e861c5192.tar.xz",
-        "url": "https://ziglang.org/builds/zig-x86_64-linux-0.18.0-dev.2087+e861c5192.tar.xz",
-        "sha256": "92f7f3937e4b586fc490dd806ae302de2ab3c05955a81b9ffbc3bf275896eef0",
-        "version": "0.18.0-dev.2087+e861c5192"
+        "file": "zig-x86_64-linux-0.18.0-dev.2093+9608999b2.tar.xz",
+        "url": "https://ziglang.org/builds/zig-x86_64-linux-0.18.0-dev.2093+9608999b2.tar.xz",
+        "sha256": "62b2d1eb5bde92f18e5712061c5716e323dde1eb595c664d47773742a1886a83",
+        "version": "0.18.0-dev.2093+9608999b2"
       },
       "aarch64-linux": {
-        "file": "zig-aarch64-linux-0.18.0-dev.2087+e861c5192.tar.xz",
-        "url": "https://ziglang.org/builds/zig-aarch64-linux-0.18.0-dev.2087+e861c5192.tar.xz",
-        "sha256": "e3fa2c8b5dccd6654c1b228941bfa76c41949f40f020658718d82a961a056577",
-        "version": "0.18.0-dev.2087+e861c5192"
+        "file": "zig-aarch64-linux-0.18.0-dev.2093+9608999b2.tar.xz",
+        "url": "https://ziglang.org/builds/zig-aarch64-linux-0.18.0-dev.2093+9608999b2.tar.xz",
+        "sha256": "d054d5e69a99303076eeea1951317b1463c3a4e3bcd20f3c0af0563f6b33293d",
+        "version": "0.18.0-dev.2093+9608999b2"
       },
       "armv7a-linux": {
         "file": "zig-linux-armv7a-0.14.0-dev.2577+271452d22.tar.xz",
         "url": "https://ziglang.org/builds/zig-linux-armv7a-0.14.0-dev.2577+271452d22.tar.xz",
         "sha256": "ce4a447027be85577f7a739a09345931572dd69f9dc68d5b53d1cf667bfaf664",
-        "version": "0.18.0-dev.2087+e861c5192"
+        "version": "0.18.0-dev.2093+9608999b2"
       },
       "riscv64-linux": {
-        "file": "zig-riscv64-linux-0.18.0-dev.2087+e861c5192.tar.xz",
-        "url": "https://ziglang.org/builds/zig-riscv64-linux-0.18.0-dev.2087+e861c5192.tar.xz",
-        "sha256": "8e71bb3a2d3ae9d1261d4ed2b444f6ad9d4b53e026878406916c7c341d205bbe",
-        "version": "0.18.0-dev.2087+e861c5192"
+        "file": "zig-riscv64-linux-0.18.0-dev.2093+9608999b2.tar.xz",
+        "url": "https://ziglang.org/builds/zig-riscv64-linux-0.18.0-dev.2093+9608999b2.tar.xz",
+        "sha256": "396f3e46f53b16420fe73ec1ba9a7a7c0a608d5415e7b1470a0cd4905a545556",
+        "version": "0.18.0-dev.2093+9608999b2"
       },
       "powerpc64le-linux": {
-        "file": "zig-powerpc64le-linux-0.18.0-dev.2087+e861c5192.tar.xz",
-        "url": "https://ziglang.org/builds/zig-powerpc64le-linux-0.18.0-dev.2087+e861c5192.tar.xz",
-        "sha256": "029535df026188a3f88be77f1d89948233aef5597831449bf30c4c79ee9d469e",
-        "version": "0.18.0-dev.2087+e861c5192"
+        "file": "zig-powerpc64le-linux-0.18.0-dev.2093+9608999b2.tar.xz",
+        "url": "https://ziglang.org/builds/zig-powerpc64le-linux-0.18.0-dev.2093+9608999b2.tar.xz",
+        "sha256": "0bab53ca223201e32363200d6254e45ab44d2bc6e459d53068f5a19af9d51628",
+        "version": "0.18.0-dev.2093+9608999b2"
       },
       "loongarch64-linux": {
-        "file": "zig-loongarch64-linux-0.18.0-dev.2087+e861c5192.tar.xz",
-        "url": "https://ziglang.org/builds/zig-loongarch64-linux-0.18.0-dev.2087+e861c5192.tar.xz",
-        "sha256": "95555378c436c47857271dff7d5d68e0e3521949f2f167aec8e666944452f371",
-        "version": "0.18.0-dev.2087+e861c5192"
+        "file": "zig-loongarch64-linux-0.18.0-dev.2093+9608999b2.tar.xz",
+        "url": "https://ziglang.org/builds/zig-loongarch64-linux-0.18.0-dev.2093+9608999b2.tar.xz",
+        "sha256": "287e7e15902375ec1619b0149943538e00d6883f8a547cc7b63d6d4b704ca037",
+        "version": "0.18.0-dev.2093+9608999b2"
       },
       "s390x-linux": {
-        "file": "zig-s390x-linux-0.18.0-dev.2087+e861c5192.tar.xz",
-        "url": "https://ziglang.org/builds/zig-s390x-linux-0.18.0-dev.2087+e861c5192.tar.xz",
-        "sha256": "0e0646223dc37d97808dbd62119f883e98ceab56137834e47dcecb089aa3b9ed",
-        "version": "0.18.0-dev.2087+e861c5192"
+        "file": "zig-s390x-linux-0.18.0-dev.2093+9608999b2.tar.xz",
+        "url": "https://ziglang.org/builds/zig-s390x-linux-0.18.0-dev.2093+9608999b2.tar.xz",
+        "sha256": "661bac62057a95a861c531175f39341ad8675761c3250754e4c870373e4ffa3b",
+        "version": "0.18.0-dev.2093+9608999b2"
       }
     }
   },
